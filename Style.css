@@ -1,1 +1,104 @@
+/* HASTI AI COLORS */
+
+:root {
+  --navy-dark: #080f2b;
+  --navy: #102d63;
+  --blue: #0866ff;
+  --gold: #e9bd58;
+  --gold-light: #ffe4a0;
+  --white: #ffffff;
+}
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+ background: radial-gradient(circle at center, #183c78 0%, #102d63 38%, #080f2b 100%);
+  color: #ffffff;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+line-height: 1.6;
+  text-align: center;
+}
+.chat-box {
+  background: #102d63;
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid #e9bd58;
+  box-shadow: 0 0 20px rgba(233, 189, 88, 0.2);
+  transition: all 0.3s ease;
+  max-width: 600px;
+}
+.chat-box:hover {
+  border-color: #ffe4a0;
+  transform: translateY(-5px);
+}
+button {
+  background: #e9bd58;
+  color: #080f2b;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+button:hover {
+  background: #ffe4a0;
+  color: #ffffff;
+}
+input {
+  width: 100%;
+  padding: 14px;
+  background: #080f2b;
+  color: #ffffff;
+  border: 1px solid #e9bd58;
+  border-radius: 10px;
+  outline: none;
+  margin-top: 15px;
+  font-size: 16px;
+  font-family: inherit;
+}
+input:focus {
+  border-color: #ffe4a0;
+  box-shadow: 0 0 12px rgba(233, 189, 88, 0.3);
+}
+input::placeholder {
+  color: #9ba9c9;
+}
+textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 14px;
+  transition: all 0.3s ease;
+  background: #080f2b;
+  color: #ffffff;
+  border: 1px solid #e9bd58;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 16px;
+  resize: vertical;
+  margin-bottom: 15px;
+  }
+textarea:focus {
+  outline: none;
+  border-color: #ffe4a0;
+  box-shadow: 0 0 15px rgba(233, 189, 88, 0.3);
+  }
+  textarea::placeholder {
+  color: #9ba9c9;
+  }
+.send-button {
+  display: block;
+  margin: 15px auto;
+  min-width: 120px;
+  font-weight: bold;
+} 
+
+
+
+
+
+
 
